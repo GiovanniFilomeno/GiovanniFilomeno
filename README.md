@@ -1,46 +1,25 @@
 # Giovanni Filomeno
 
-AI/ML Lead Engineer at BMW · PhD Candidate in Computer Science. 
+**AI/ML Technical Lead at BMW Group · Ph.D. Candidate in Computer Science**
 
-Impact-driven engineer with experience bridging research and production systems.
+I build production machine-learning systems and research robust multimodal AI. My work spans predictive maintenance, long-context NLP, multimodal diagnostics, recommender systems, and model deployment under real-world engineering constraints.
 
-Building production AI systems with measurable impact, including recall reduction, multi-million-euro cost savings, and large-scale deployment across countries.
+I am pursuing a Ph.D. at Johannes Kepler University Linz with Prof. Markus Schedl, focusing on multimodal recommender systems, intent awareness, and learning with missing modalities. I completed an M.Sc. in Artificial Intelligence at JKU in 2026; my thesis investigated DPO-inspired preference learning without an explicit reward model in a controlled continuous environment. I also hold a Dr.-Ing. focused on optimization and numerical methods.
 
-Focus: multimodal retrieval, recommender systems, long-context NLP, and robust learning under real-world constraints.
+## Selected work
 
-## What I do
+- [Preference Learning without Explicit Reward Modeling](https://github.com/GiovanniFilomeno/Direct_Preference_Learning_LLM_Thesis) — Public research companion to my 2026 AI master's thesis, covering 29 experimental variants across 10 fixed seeds, with archived metrics, tests, and reproducibility notes.
+- [M.Sc. Artificial Intelligence Portfolio](https://github.com/GiovanniFilomeno/MSc-Artificial-Intelligence) — Curated technical evidence across deep reinforcement learning, explainable AI, applied machine learning, and recommender systems.
+- [DCASE 2025 Language-Based Audio Retrieval](https://dcase.community/challenge2025/task-language-based-audio-retrieval-results#Filomeno2025_t6) — Team submission based on a PaSST-RoBERTa dual encoder with partial fine-tuning, attention pooling, and spectrogram augmentation.
+- [Retinal Vessel Segmentation with Implicit Neural Representations](https://github.com/GiovanniFilomeno/Retina_segmentation_with_Implicit_Neural_Representation) — Maintained PyTorch research baseline with explicit evidence limits, synthetic checks, tests, and CI.
+- [EV Charging Network Optimization](https://github.com/GiovanniFilomeno/Optimization-Charging-Station-Network-MscThesis) — Research archive combining geospatial graph analytics, machine learning, and evolutionary optimization.
 
-- Design and deploy AI systems across text, audio, images, and time series
-- Lead industrial ML initiatives with direct business impact (recall reduction, diagnostics, automation)
-- Research multimodal learning under missing modalities and intent-aware architectures
-- Build long-context NLP pipelines beyond standard transformer limits
+## Focus and technology
 
-## Technical Highlights
+Multimodal recommender systems · Retrieval · Preference learning · Long-context NLP · Robust ML
 
-- Multimodal systems combining text, audio, images, and time series
-- Dual-encoder architectures for retrieval (audio-text)
-- Long-context NLP with sliding-window inference (>10k tokens)
-- Transformer-based pipelines with scalable deployment
-- PyTorch-based modeling and AWS-based data pipelines (S3, Glue, Athena)
-
-## Selected Work
-
-### Multimodal Retrieval and Recommender Systems
-Designed dual-encoder architectures (audio + text) for retrieval tasks, with attention-based pooling and partial fine-tuning. Focus on robustness under missing modalities and intent-aware recommendation.
-
-### Industrial AI Systems at BMW
-Developed and deployed AI models across multiple modalities (time series, audio, images), contributing to recall reduction and multi-million-euro cost savings.
-
-### Long-context NLP Systems
-Designed transformer-based pipelines extending beyond 10k tokens via sliding-window inference under fixed GPU memory constraints.
-
-### Direct Preference Optimization for LLMs
-Master thesis on preference-based learning and implicit policy optimization in continuous spaces.
-
-## Interests
-
-Multimodal learning, recommender systems, retrieval, LLMs, preference learning, industrial AI, and scalable ML systems.
+Python · PyTorch · TensorFlow · scikit-learn · AWS · SQL · C · C++
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/giovanni-filomeno-2605a097/) · [Google Scholar](https://scholar.google.com/citations?user=D--FeJkAAAAJ&hl=it)
+[LinkedIn](https://www.linkedin.com/in/giovanni-filomeno-2605a097/) · [Google Scholar](https://scholar.google.com/citations?user=D--FeJkAAAAJ&hl=en) · [Stanford learner story](https://online.stanford.edu/learner-stories/ai-professional-program-gives-lifelong-learner-tools-impact)
