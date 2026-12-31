@@ -1,6 +1,6 @@
 # Giovanni Filomeno
 
-**AI/ML Technical Lead at BMW Group · Ph.D. Candidate in Computer Science**
+**Senior Applied AI/ML Engineer at BMW Group · Ph.D. Candidate in Computer Science**
 
 I build production machine-learning systems and research robust multimodal AI. My work spans predictive maintenance, long-context NLP, multimodal diagnostics, recommender systems, and model deployment under real-world engineering constraints.
 
